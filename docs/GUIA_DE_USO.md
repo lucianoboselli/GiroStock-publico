@@ -2,6 +2,8 @@
 
 [← Voltar à apresentação](../README.md) · [Política de Privacidade](../POLITICA_DE_PRIVACIDADE.md)
 
+**Acabou de instalar?** Comece pelo [guia rápido: baixei o app, e agora?](GUIA_RAPIDO.md).
+
 Este guia acompanha as funções do GiroStock para estoque, clientes, vendas e compartilhamento. **As imagens são ilustrações com dados fictícios, baseadas na interface; não são capturas do aplicativo em execução.** Os números servem apenas como legenda e não aparecem no app. Os rótulos e as ações disponíveis podem variar conforme a versão e sua permissão na loja.
 
 ## 1. Estoque

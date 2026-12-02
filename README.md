@@ -12,7 +12,20 @@ Você pode começar usando o aplicativo **somente no aparelho**. Mas ele foi pen
 
 > **O aplicativo é gratuito.** O uso dos serviços Firebase/Google Cloud pode gerar custos, pagos **diretamente ao Google**, pela conta de faturamento do proprietário do projeto. Esses custos não são uma assinatura do GiroStock.
 
-[Guia dos botões e das telas](docs/GUIA_DE_USO.md) · [Como conectar ao Firebase](#como-conectar-a-loja-ao-firebase) · [Custos da nuvem](#quanto-custa) · [Política de Privacidade](POLITICA_DE_PRIVACIDADE.md)
+[Baixei o app. E agora?](docs/GUIA_RAPIDO.md) · [Guia dos botões e das telas](docs/GUIA_DE_USO.md) · [Como conectar ao Firebase](#como-conectar-a-loja-ao-firebase) · [Custos da nuvem](#quanto-custa) · [Política de Privacidade](POLITICA_DE_PRIVACIDADE.md)
+
+## Acabei de instalar. Preciso criar uma conta?
+
+**Não para usar localmente.** Ao abrir o GiroStock pela primeira vez, uma loja local chamada **Minha loja** já fica disponível no aparelho.
+
+1. Em **Estoque**, use **+ Produto** para cadastrar um produto.
+2. Deslize o produto, escolha **Entrada** e registre quantas unidades você possui.
+3. Em **Clientes**, cadastre um cliente.
+4. No Estoque, toque em **Nova venda**, selecione o cliente, adicione os produtos e confirme.
+
+Você já pode gerenciar seus registros locais, inclusive sem internet. A conta GiroStock será necessária para usar as funções de compartilhamento. **Criar uma conta não envia seus dados automaticamente para o Firebase.**
+
+[Abra o guia rápido, do primeiro cadastro à conexão com a nuvem →](docs/GUIA_RAPIDO.md)
 
 ## O que você pode fazer
 
@@ -62,16 +75,6 @@ As imagens abaixo são **ilustrações baseadas na interface, com dados fictíci
 Em Estoque, Clientes e histórico de Vendas, você pode puxar a lista para baixo para atualizar a tela. Com o Firebase ativo, o aplicativo consulta os dados correspondentes àquela página.
 
 [Veja o guia ilustrado completo, com a função de cada botão →](docs/GUIA_DE_USO.md)
-
-## Seus primeiros registros no modo local
-
-1. Abra o GiroStock e use a loja local do aparelho.
-2. Toque em **+ Produto**, informe a descrição e salve.
-3. Deslize o produto e escolha **Entrada** para registrar as unidades disponíveis.
-4. Abra **Clientes** e cadastre um cliente.
-5. Volte ao Estoque, toque em **Nova venda**, selecione o cliente, adicione produtos e quantidades e confirme.
-
-A venda registrada movimenta o estoque e passa a fazer parte do histórico da loja.
 
 ## Como conectar a loja ao Firebase
 
