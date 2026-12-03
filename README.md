@@ -12,7 +12,15 @@ Você pode começar usando o aplicativo **somente no aparelho**. Mas ele foi pen
 
 > **O aplicativo é gratuito.** O uso dos serviços Firebase/Google Cloud pode gerar custos, pagos **diretamente ao Google**, pela conta de faturamento do proprietário do projeto. Esses custos não são uma assinatura do GiroStock.
 
-[Baixei o app. E agora?](docs/GUIA_RAPIDO.md) · [Guia dos botões e das telas](docs/GUIA_DE_USO.md) · [Como conectar ao Firebase](#como-conectar-a-loja-ao-firebase) · [Custos da nuvem](#quanto-custa) · [Política de Privacidade](POLITICA_DE_PRIVACIDADE.md)
+[Baixei o app. E agora?](docs/GUIA_RAPIDO.md) · [Guia dos botões e das telas](docs/GUIA_DE_USO.md) · [Como conectar ao Firebase](#como-conectar-a-loja-ao-firebase) · [Custos da nuvem](#quanto-custa) · [Excluir minha conta](EXCLUSAO_DE_CONTA.md) · [Política de Privacidade](POLITICA_DE_PRIVACIDADE.md)
+
+## Excluir sua conta GiroStock
+
+Você pode excluir a conta em **Conta → Excluir conta** ou solicitar a exclusão por e-mail para **[lpuzer@yahoo.com.br](mailto:lpuzer@yahoo.com.br?subject=Excluir%20conta%20GiroStock)**, com o assunto **Excluir conta GiroStock** e o e-mail cadastrado. Não é necessário reinstalar o app para enviar a solicitação por e-mail. Nunca envie sua senha.
+
+**A exclusão é definitiva.** Se a conta for proprietária de lojas, o compartilhamento delas será encerrado para toda a equipe. Projetos Firebase, registros comerciais e cobranças do Google não são excluídos ou cancelados por essa ação.
+
+[Veja o passo a passo e quais dados são excluídos ou mantidos →](EXCLUSAO_DE_CONTA.md)
 
 ## Acabei de instalar. Preciso criar uma conta?
 

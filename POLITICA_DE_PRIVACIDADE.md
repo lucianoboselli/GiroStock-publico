@@ -86,6 +86,8 @@ Também é possível solicitar a exclusão sem reinstalar o aplicativo: envie um
 
 Desinstalar o aplicativo, sair da conta ou revogar a autorização Google não equivale a solicitar a exclusão da conta GiroStock.
 
+[Consulte o guia de exclusão da conta, com o passo a passo no aplicativo, a solicitação por e-mail e os dados excluídos ou mantidos.](EXCLUSAO_DE_CONTA.md)
+
 ## 9. Seus direitos
 
 Nos termos da legislação aplicável, você pode solicitar confirmação do tratamento, acesso e correção dos dados, informações sobre compartilhamento, anonimização, bloqueio ou eliminação quando cabíveis, portabilidade nos limites regulamentares, revogação do consentimento e revisão de decisões automatizadas quando aplicável. Você também pode apresentar uma reclamação à Autoridade Nacional de Proteção de Dados (ANPD).
